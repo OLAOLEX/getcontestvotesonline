@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "new_articles": [
+    "multiple-business-award-categories",
+    "nominated-award-before-voting-opens",
+    "video-contest-votes",
+    "woobox-entry-missing-from-gallery",
+    "public-votes-and-judges",
+    "social-poll-or-external-contest-link"
+  ],
+  "existing_file_changes": [
+    "sitemap.xml",
+    "blog/index.html"
+  ],
+  "protected_files": "All existing files except blog index and sitemap unchanged by SHA256",
+  "link_checks": "passed",
+  "sources_rechecked_by": "three parallel drafting agents",
+  "publication": "prepared for deployment"
+}
