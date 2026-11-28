@@ -15,5 +15,6 @@
   "protected_files": "All existing files except blog index and sitemap unchanged by SHA256",
   "link_checks": "passed",
   "sources_rechecked_by": "three parallel drafting agents",
-  "publication": "prepared for deployment"
+  "publication": "deployed; all 6 canonical URLs returned HTTP 200",
+  "cloudflare_version": "d5478bf4-1450-4ce5-8de8-0b3ceacea992"
 }
